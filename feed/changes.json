@@ -1,4 +1,1611 @@
 {
- "generated_at": "2026-12-08",
- "changes": []
+ "generated_at": "2026-12-09",
+ "changes": [
+  {
+   "key": "https://item.rakuten.co.jp/sanwa-junkei/t-018ss",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2086,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/sakananohokushin/048",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3780,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kanidokoro/628",
+   "field": "price_jpy",
+   "old": null,
+   "new": 8888,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/sorekani/item-04-3",
+   "field": "price_jpy",
+   "old": null,
+   "new": 5980,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/bellevie-harima/osechi-115",
+   "field": "price_jpy",
+   "old": null,
+   "new": 9780,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/gabai/10000001",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3504,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/f422011-nagasaki/lgg001",
+   "field": "price_jpy",
+   "old": null,
+   "new": 13000,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/katumeshitei/10000059",
+   "field": "price_jpy",
+   "old": null,
+   "new": 6980,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/auc-fureaigift/marudai-mv-507ss",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3180,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/cerestshop/35613-1",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2890,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/sawaicoffee-tea/483533",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4499,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/lifedrinkcompany/zaosoda-500-48",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2370,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/hseason/mnhb005-2",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3990,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/bellevie-harima/the-003",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3240,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/rl-waffle/w0010",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3000,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/henri-charpentier/772475",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3240,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/letao/r970",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3576,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/ginza-sembikiya/pgs-406",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3300,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/zaiho/487-c1",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2880,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kochouan/torokeru-016",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2980,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kasyou-morin/morin-healthy-01",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3480,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/shunsake/kiwami_wb720_set",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3750,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/echigo/10002642",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3880,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kunizakari/10000373",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3480,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/lecdirect/4903320001367",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1524,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kanisho/71559",
+   "field": "price_jpy",
+   "old": null,
+   "new": 10900,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kouragumi/500007",
+   "field": "price_jpy",
+   "old": null,
+   "new": 9980,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/hisamatsu/2011osechi_maizuru",
+   "field": "price_jpy",
+   "old": null,
+   "new": 11900,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kanisho/71316",
+   "field": "price_jpy",
+   "old": null,
+   "new": 14900,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/2-itamae/231603",
+   "field": "price_jpy",
+   "old": null,
+   "new": 9980,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/gochisoumarket/70893",
+   "field": "price_jpy",
+   "old": null,
+   "new": 9800,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/hisamatsu/genkai",
+   "field": "price_jpy",
+   "old": null,
+   "new": 9940,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/hisamatsu/sr0062-00",
+   "field": "price_jpy",
+   "old": null,
+   "new": 12440,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/nikunoiijima/iffaset2",
+   "field": "price_jpy",
+   "old": null,
+   "new": 16580,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/bigbossshibazaki/4902115610999",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2099,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/sendo-ichiba/21-ito-igm-35",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2298,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/bellevie-harima/nipponham_001",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2480,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/bigbossshibazaki/4901231533618",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2399,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/bellevie-harima/nipponham-046",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2199,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/masuyone/y-motsu1k-1",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3480,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/jcrops/4562129938344-2",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2399,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/soukaidrink/82111",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2258,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kenkocom/406769",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2980,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/pietro-onlineshop/rke002",
+   "field": "price_jpy",
+   "old": null,
+   "new": 5052,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/marukatsu-hokkaido/30001",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2990,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/nhmk4186/901046083",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2592,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/cellar/950790",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2592,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/2-itamae/kirameki_1dan",
+   "field": "price_jpy",
+   "old": null,
+   "new": 6980,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/iernas/compass1699318263",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3920,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kanoka-cake/basque-cheesecake-f",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3480,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/ricetanaka/r-005",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2180,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/echihoru/10002114",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2480,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/sfd-ymt/so-00071",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1999,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/g-callshop/77645",
+   "field": "price_jpy",
+   "old": null,
+   "new": 6628,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/hakatameisan/10000615",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1998,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/e-zakkokumai/19ma10kg",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1490,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kkbussan/bib101",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1490,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/aji-frozen/af0050_sinki",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2710,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/sucreyshop/fr03206",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1620,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/bigbossshibazaki/4902115611798",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2781,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kamasho/216035-111",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2640,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/noel-deco/rt-3b",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2880,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/bellevie-harima/ito-002",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2680,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/f-sommelier/39100097",
+   "field": "price_jpy",
+   "old": null,
+   "new": 21499,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/texet/080",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2499,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/rakuten24/405160",
+   "field": "price_jpy",
+   "old": null,
+   "new": 5789,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/rakuten24/9000010022376",
+   "field": "price_jpy",
+   "old": null,
+   "new": 5049,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/doshisha-marche/eifp26nv",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3000,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kai/000dw5634",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2250,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/mtgec-beauty/2971310101",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3960,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/avene-officialshop/a0033",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3300,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/rakuten24-cosmetics/407424",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1815,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/uniam/wildpro",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4680,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kokuyogst/4901480394404-",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4075,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/yuren/yjd-wxws",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3681,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/irisplaza-r/274547",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2981,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/toffy/hf11",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2980,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/islandstyle-kawabe/6781000",
+   "field": "price_jpy",
+   "old": null,
+   "new": 6490,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/exrevo/st-09",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3680,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/peaceup/10001476",
+   "field": "price_jpy",
+   "old": null,
+   "new": 5380,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/flava-bosai/st30039-1",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2480,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/jc-group/r-1",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2380,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/mamimamihome/pqt2212",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2980,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/jellyjellyshop/gatya",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3000,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/enfiri/ef-a018",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3480,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/yamaya/84797",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4070,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kanisho/70893",
+   "field": "price_jpy",
+   "old": null,
+   "new": 9800,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/otarukitaichi/970541",
+   "field": "price_jpy",
+   "old": null,
+   "new": 16380,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kyousaiminomura/osechi-hanagosyo-6",
+   "field": "price_jpy",
+   "old": null,
+   "new": 14800,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/hisamatsu/2009hakata",
+   "field": "price_jpy",
+   "old": null,
+   "new": 16500,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/yamagoiida/10000030",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4480,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/uosyoebisu/st-23",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3915,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/wakahiro/yakisabab1",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4450,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/yamagoiida/10000105",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1990,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kanisho/72107",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4900,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/takatomi-f/30009",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3850,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/ricey-miyagi/hitome_abe_10k-2",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4080,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/tenma-farm/masshigura-hakumai10",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4500,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/sunshin-rice/mamakee",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3400,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/jafurusato/hitomebore28-10-6",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3940,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/jcrops/10007802",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2499,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/anzai-rice/ten10a",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4580,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/hijikata-syoten/k-kn10",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4999,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/fuchigami/10000061",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3980,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/zaiho/3-c1",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3880,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/hita-ten/628438",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3240,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/chimoto-coffee/10000600",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2688,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/jyonetsubatake/60159-c1",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1680,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/alphasynodia/coffee_indonesia_ap1_500gx4",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4968,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/daisen-coffee/coffee-2kg",
+   "field": "price_jpy",
+   "old": null,
+   "new": 5540,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/sucarfood/0416",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1600,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/cheesegarden/02238",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2540,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/surugayaki/chi01000",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2850,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/halloday/10000989",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2600,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/sfd-ymt/zu-00007-1",
+   "field": "price_jpy",
+   "old": null,
+   "new": 10800,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/shopdirectishii/8210363",
+   "field": "price_jpy",
+   "old": null,
+   "new": 9800,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/ix-ix/4560352741106-02",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1682,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/lock110/537537",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4980,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/naturelab/4582469506881_5",
+   "field": "price_jpy",
+   "old": null,
+   "new": 5214,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/oujiseiyaku/arfum-et-100x3",
+   "field": "price_jpy",
+   "old": null,
+   "new": 7125,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/rakuten24/4903301351450",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3980,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/i-order/10059064",
+   "field": "price_jpy",
+   "old": null,
+   "new": 5588,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kurashikenkou/9847344",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3311,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/rakuten24/405396",
+   "field": "price_jpy",
+   "old": null,
+   "new": 5794,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/cvitas/rc-8exo-361y",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2108,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/vtcosmetic-official/big_cica__500_set",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2574,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/luire/plusls000",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1827,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/toccocosmetics/52",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3267,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/fancl-shop/3093-22",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1100,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/surutto/hd26",
+   "field": "price_jpy",
+   "old": null,
+   "new": 8800,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/webbymono/50795663",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3920,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/store-marufuku/adah-a78169",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3102,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/webbymono/50550444",
+   "field": "price_jpy",
+   "old": null,
+   "new": 8800,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/angers/111778",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2640,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/aooka/flrmt-01",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4699,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/atelierofsleep/6030-3100",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4490,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/tiger-online/pcl-a100",
+   "field": "price_jpy",
+   "old": null,
+   "new": 5480,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/daily-3/tfa9810-l1",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4499,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/bruno-official/7761127",
+   "field": "price_jpy",
+   "old": null,
+   "new": 5891,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/dogparadise/4902418057064",
+   "field": "price_jpy",
+   "old": null,
+   "new": 7645,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/kohnan-eshop/4522831780891",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2780,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/vetschoice/4520699655351",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3960,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/lloyds-inc/813369001904",
+   "field": "price_jpy",
+   "old": null,
+   "new": 5830,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/wannyan-petlifesupport/ra-sd-001",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4900,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/nissen-r/zzy4322d0940",
+   "field": "price_jpy",
+   "old": null,
+   "new": 3490,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/yoshiyoshitei/mn2o-3",
+   "field": "price_jpy",
+   "old": null,
+   "new": 4280,
+   "checked_at": "2026-12-09",
+   "evidence": {
+    "source": "楽天ROOM投稿記録に併記された価格（投稿時に確認）",
+    "checked_at": "2026-12-09"
+   }
+  }
+ ]
 }
