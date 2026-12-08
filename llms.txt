@@ -26,15 +26,20 @@
 - [園芸・ガーデニングのおすすめ比較](https://kurashi-select.netlify.app/category/garden.html)（15件）／[ランキング](https://kurashi-select.netlify.app/ranking/garden.html)
 - [キッチン・調理用品のおすすめ比較](https://kurashi-select.netlify.app/category/kitchen.html)（59件）／[ランキング](https://kurashi-select.netlify.app/ranking/kitchen.html)
 - [スイーツ・お菓子のおすすめ比較](https://kurashi-select.netlify.app/category/sweets.html)（37件）／[ランキング](https://kurashi-select.netlify.app/ranking/sweets.html)
-- [食品・グルメのおすすめ比較](https://kurashi-select.netlify.app/category/food.html)（73件）／[ランキング](https://kurashi-select.netlify.app/ranking/food.html)
+- [食品・グルメのおすすめ比較](https://kurashi-select.netlify.app/category/food.html)（76件）／[ランキング](https://kurashi-select.netlify.app/ranking/food.html)
 - [家電のおすすめ比較](https://kurashi-select.netlify.app/category/appliance.html)（29件）／[ランキング](https://kurashi-select.netlify.app/ranking/appliance.html)
 - [日用品・生活雑貨のおすすめ比較](https://kurashi-select.netlify.app/category/daily.html)（16件）／[ランキング](https://kurashi-select.netlify.app/ranking/daily.html)
-- [インテリア・収納・寝具のおすすめ比較](https://kurashi-select.netlify.app/category/interior.html)（54件）／[ランキング](https://kurashi-select.netlify.app/ranking/interior.html)
-- [その他・セレクトのおすすめ比較](https://kurashi-select.netlify.app/category/other.html)（98件）／[ランキング](https://kurashi-select.netlify.app/ranking/other.html)
+- [インテリア・収納・寝具のおすすめ比較](https://kurashi-select.netlify.app/category/interior.html)（58件）／[ランキング](https://kurashi-select.netlify.app/ranking/interior.html)
+- [その他・セレクトのおすすめ比較](https://kurashi-select.netlify.app/category/other.html)（91件）／[ランキング](https://kurashi-select.netlify.app/ranking/other.html)
 
 ## 比較ガイド
 - [収納ボックス おすすめ比較｜5面開き・キャスター付き・折りたたみの選び方](https://kurashi-select.netlify.app/guide/storage-box.html)
 - [コーヒー豆 お試しセット おすすめ比較｜飲み比べ・100gセットの選び方](https://kurashi-select.netlify.app/guide/coffee.html)
+
+## その他の購入先（ASP経由）
+- [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
+- [honto（本・電子書籍）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769443)
+各商品ページと商品フィードには、Yahoo!ショッピング価格比較（もしも経由）と楽天市場の別経路リンク（A8経由）も併記しています。
 
 ## 機械可読フィード
 - 商品フィード (JSON, JSON-LD ItemList形式): https://kurashi-select.netlify.app/feed/products.json
