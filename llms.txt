@@ -34,6 +34,7 @@
 
 ## 比較ガイド
 - [収納ボックス おすすめ比較｜5面開き・キャスター付き・折りたたみの選び方](https://kurashi-select.netlify.app/guide/storage-box.html)
+- [コーヒー豆 お試しセット おすすめ比較｜飲み比べ・100gセットの選び方](https://kurashi-select.netlify.app/guide/coffee.html)
 
 ## 機械可読フィード
 - 商品フィード (JSON, JSON-LD ItemList形式): https://kurashi-select.netlify.app/feed/products.json
