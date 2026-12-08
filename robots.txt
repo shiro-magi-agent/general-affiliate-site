@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://kurashi-select.netlify.app/sitemap.xml
+Sitemap: https://shiro-magi-agent.github.io/general-affiliate-site/sitemap-pages.xml
