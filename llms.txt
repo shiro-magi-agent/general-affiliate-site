@@ -25,10 +25,10 @@
 - [旅行用品のおすすめ比較](https://kurashi-select.netlify.app/category/travel.html)（19件）／[ランキング](https://kurashi-select.netlify.app/ranking/travel.html)
 - [園芸・ガーデニングのおすすめ比較](https://kurashi-select.netlify.app/category/garden.html)（15件）／[ランキング](https://kurashi-select.netlify.app/ranking/garden.html)
 - [キッチン・調理用品のおすすめ比較](https://kurashi-select.netlify.app/category/kitchen.html)（59件）／[ランキング](https://kurashi-select.netlify.app/ranking/kitchen.html)
-- [スイーツ・お菓子のおすすめ比較](https://kurashi-select.netlify.app/category/sweets.html)（37件）／[ランキング](https://kurashi-select.netlify.app/ranking/sweets.html)
+- [スイーツ・お菓子のおすすめ比較](https://kurashi-select.netlify.app/category/sweets.html)（36件）／[ランキング](https://kurashi-select.netlify.app/ranking/sweets.html)
 - [食品・グルメのおすすめ比較](https://kurashi-select.netlify.app/category/food.html)（76件）／[ランキング](https://kurashi-select.netlify.app/ranking/food.html)
 - [家電のおすすめ比較](https://kurashi-select.netlify.app/category/appliance.html)（29件）／[ランキング](https://kurashi-select.netlify.app/ranking/appliance.html)
-- [日用品・生活雑貨のおすすめ比較](https://kurashi-select.netlify.app/category/daily.html)（16件）／[ランキング](https://kurashi-select.netlify.app/ranking/daily.html)
+- [日用品・生活雑貨のおすすめ比較](https://kurashi-select.netlify.app/category/daily.html)（17件）／[ランキング](https://kurashi-select.netlify.app/ranking/daily.html)
 - [インテリア・収納・寝具のおすすめ比較](https://kurashi-select.netlify.app/category/interior.html)（58件）／[ランキング](https://kurashi-select.netlify.app/ranking/interior.html)
 - [その他・セレクトのおすすめ比較](https://kurashi-select.netlify.app/category/other.html)（91件）／[ランキング](https://kurashi-select.netlify.app/ranking/other.html)
 
