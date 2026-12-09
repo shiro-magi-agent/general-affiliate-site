@@ -12,6 +12,20 @@
 <meta property="og:type" content="product">
 <meta property="og:site_name" content="くらしセレクト">
 <link rel="stylesheet" href="../assets/style.css">
+<script>
+/* First-party measurement (2026-12-09): pageviews with referrer and
+   outbound store-click events by button position (data-pos) and
+   route.  Inert until config analytics_endpoint is set; production
+   links and measurement IDs are untouched. */
+(function(){var EP='';if(!EP)return;
+function send(p){try{navigator.sendBeacon(EP+'?'+p);}catch(e){}}
+send('t=page&path='+encodeURIComponent(location.pathname)+'&ref='+encodeURIComponent(document.referrer||''));
+document.addEventListener('click',function(ev){var a=ev.target.closest('a');if(!a)return;
+var h=a.getAttribute('href')||'';
+var route=h.indexOf('af.moshimo.com')>=0?'moshimo':h.indexOf('hb.afl.rakuten.co.jp')>=0?'rakuten-hgc':(h.indexOf('a8.net')>=0?'a8':null);
+if(!route)return;var pos=a.getAttribute('data-pos')||'page';
+send('t=click&path='+encodeURIComponent(location.pathname)+'&pos='+pos+'&route='+route);});})();
+</script>
 </head>
 <body class="has-bar">
 <header><a class="site" href="../index.html">くらしセレクト</a><div class="tag">楽天市場の比較・ランキング・用途別ガイド</div></header>

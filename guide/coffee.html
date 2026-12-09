@@ -12,6 +12,20 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="くらしセレクト">
 <link rel="stylesheet" href="../assets/style.css">
+<script>
+/* First-party measurement (2026-12-09): pageviews with referrer and
+   outbound store-click events by button position (data-pos) and
+   route.  Inert until config analytics_endpoint is set; production
+   links and measurement IDs are untouched. */
+(function(){var EP='';if(!EP)return;
+function send(p){try{navigator.sendBeacon(EP+'?'+p);}catch(e){}}
+send('t=page&path='+encodeURIComponent(location.pathname)+'&ref='+encodeURIComponent(document.referrer||''));
+document.addEventListener('click',function(ev){var a=ev.target.closest('a');if(!a)return;
+var h=a.getAttribute('href')||'';
+var route=h.indexOf('af.moshimo.com')>=0?'moshimo':h.indexOf('hb.afl.rakuten.co.jp')>=0?'rakuten-hgc':(h.indexOf('a8.net')>=0?'a8':null);
+if(!route)return;var pos=a.getAttribute('data-pos')||'page';
+send('t=click&path='+encodeURIComponent(location.pathname)+'&pos='+pos+'&route='+route);});})();
+</script>
 </head>
 <body>
 <header><a class="site" href="../index.html">くらしセレクト</a><div class="tag">楽天市場の比較・ランキング・用途別ガイド</div></header>
@@ -30,17 +44,17 @@
 <td>300g（100g×3袋）</td>
 <td>豆のまま／中挽き（粉）を選択</td>
 <td>約493円（送料無料・1,480円÷300gの計算値）</td>
-<td><a class="btn2" href="#detail">詳細を比較する</a><a class="btn" href="https://af.moshimo.com/af/c/click?a_id=5966459&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaisen-coffee%2Fcoffee-select-001" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
+<td><a class="btn2" href="#detail">詳細を比較する</a><a class="btn" data-pos="lead" href="https://af.moshimo.com/af/c/click?a_id=5966459&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaisen-coffee%2Fcoffee-select-001" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
 <tr><td class="pn"><a href="../item/22bc6ca1d8.html">コーヒー豆 マラウィ ベルベットモンキー</a></td>
 <td>100g／200g／300g／400g</td>
 <td>豆のまま（自家焙煎）</td>
 <td>1,300円（送料無料・1,300円÷100g）</td>
-<td><a class="btn2" href="#detail">詳細を比較する</a><a class="btn" href="https://af.moshimo.com/af/c/click?a_id=5966459&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcoffee-maru%2Fmalawi_200" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
+<td><a class="btn2" href="#detail">詳細を比較する</a><a class="btn" data-pos="lead" href="https://af.moshimo.com/af/c/click?a_id=5966459&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Fcoffee-maru%2Fmalawi_200" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
 <tr><td class="pn"><a href="../item/866e0b036b.html">コーヒー豆 500g〜 4種ブレンド（GURAMU TOKYO）</a></td>
 <td>500g</td>
 <td>商品名に形態の記載なし</td>
 <td>未確認</td>
-<td><a class="btn2" href="#detail">詳細を比較する</a><a class="btn" href="https://af.moshimo.com/af/c/click?a_id=5966459&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkkbussan%2Fbib101" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
+<td><a class="btn2" href="#detail">詳細を比較する</a><a class="btn" data-pos="lead" href="https://af.moshimo.com/af/c/click?a_id=5966459&amp;p_id=54&amp;pc_id=54&amp;pl_id=616&amp;url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkkbussan%2Fbib101" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
 </tbody>
 </table></div>
 <p class="note">内容量・形態は2026-12-08に楽天市場の商品ページで確認した表示です。100g当たり価格は、確認済みの価格と内容量（グラム数）の両方がそろった商品だけを計算値として載せ、計算できない商品は「未確認」と表示しています。</p>
@@ -72,7 +86,7 @@
 <td>100g×3袋／15種から3種を選べる／浅煎り〜深煎り／送料無料</td>
 <td>初めての店の豆を少量で試したい人</td>
 <td>ドリップバッグの手軽さを求める人（豆・粉のみの商品です）</td>
-<td><a class="btn2" href="../item/312e46bfbb.html">詳細を比較する</a><a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaisen-coffee%2Fcoffee-select-001" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
+<td><a class="btn2" href="../item/312e46bfbb.html">詳細を比較する</a><a class="btn" data-pos="detail" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaisen-coffee%2Fcoffee-select-001" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
 <tr><td class="no">2</td>
 <td class="pn"><a href="../item/22bc6ca1d8.html">コーヒー豆 マラウィ ベルベットモンキー</a></td>
 <td>1,300円〜（2026-12-08確認）</td>
@@ -83,7 +97,7 @@
 <td>商品名に特徴の記載なし</td>
 <td>自宅用コーヒーを探す人</td>
 <td>粉やドリップバッグで買いたい人</td>
-<td><a class="btn2" href="../item/22bc6ca1d8.html">詳細を比較する</a><a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcoffee-maru%2Fmalawi_200" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
+<td><a class="btn2" href="../item/22bc6ca1d8.html">詳細を比較する</a><a class="btn" data-pos="detail" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fcoffee-maru%2Fmalawi_200" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
 <tr><td class="no">3</td>
 <td class="pn"><a href="../item/866e0b036b.html">コーヒー豆 500g〜 4種ブレンド（GURAMU TOKYO）</a></td>
 <td>1,490円〜（2026-12-09確認）</td>
@@ -94,7 +108,7 @@
 <td>商品名に特徴の記載なし</td>
 <td>自宅用コーヒーを探す人</td>
 <td>未確認</td>
-<td><a class="btn2" href="../item/866e0b036b.html">詳細を比較する</a><a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkkbussan%2Fbib101" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
+<td><a class="btn2" href="../item/866e0b036b.html">詳細を比較する</a><a class="btn" data-pos="detail" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fkkbussan%2Fbib101" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
 <tr><td class="no">4</td>
 <td class="pn"><a href="../item/655be142f3.html">情熱畑 名古屋街角喫茶珈琲 コーヒー豆 深煎り 500g</a></td>
 <td>1,680円〜（2026-12-09確認）</td>
@@ -105,7 +119,7 @@
 <td>商品名に特徴の記載なし</td>
 <td>自宅用コーヒーを探す人</td>
 <td>未確認</td>
-<td><a class="btn2" href="../item/655be142f3.html">詳細を比較する</a><a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyonetsubatake%2F60159-c1" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
+<td><a class="btn2" href="../item/655be142f3.html">詳細を比較する</a><a class="btn" data-pos="detail" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjyonetsubatake%2F60159-c1" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
 <tr><td class="no">5</td>
 <td class="pn"><a href="../item/eb2302bc2f.html">タイ産コーヒー豆100g 深煎り（JoyDrive Plus）</a></td>
 <td>2,000円（2026-12-08確認）</td>
@@ -116,7 +130,7 @@
 <td>商品名に特徴の記載なし</td>
 <td>自宅用コーヒーを探す人</td>
 <td>大容量でまとめ買いしたい人（100gのみの商品です）</td>
-<td><a class="btn2" href="../item/eb2302bc2f.html">詳細を比較する</a><a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjoydriveplus%2Fthailand_coffee100g" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
+<td><a class="btn2" href="../item/eb2302bc2f.html">詳細を比較する</a><a class="btn" data-pos="detail" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fjoydriveplus%2Fthailand_coffee100g" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
 <tr><td class="no">6</td>
 <td class="pn"><a href="../item/b61877a6b9.html">チモトコーヒー Medium Roast Blend ミディアムローストブレンド 400g×2袋</a></td>
 <td>2,688円〜（2026-12-09確認）</td>
@@ -127,7 +141,7 @@
 <td>商品名に特徴の記載なし</td>
 <td>自宅用コーヒーを探す人</td>
 <td>未確認</td>
-<td><a class="btn2" href="../item/b61877a6b9.html">詳細を比較する</a><a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchimoto-coffee%2F10000600" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
+<td><a class="btn2" href="../item/b61877a6b9.html">詳細を比較する</a><a class="btn" data-pos="detail" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fchimoto-coffee%2F10000600" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
 <tr><td class="no">7</td>
 <td class="pn"><a href="../item/6a7ae4b60b.html">澤井珈琲 焼きたてコーヒー福袋 フォルティシモ＆ビクトリー</a></td>
 <td>2,788円〜（2026-12-08確認）</td>
@@ -138,7 +152,7 @@
 <td>商品名に特徴の記載なし</td>
 <td>内容おまかせで量をまとめ買いしたい人</td>
 <td>中身を自分で選びたい人／少量で試したい人</td>
-<td><a class="btn2" href="../item/6a7ae4b60b.html">詳細を比較する</a><a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2Fac-sale-1960" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
+<td><a class="btn2" href="../item/6a7ae4b60b.html">詳細を比較する</a><a class="btn" data-pos="detail" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2Fac-sale-1960" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
 <tr><td class="no">8</td>
 <td class="pn"><a href="../item/8bcab1f7d1.html">コーヒー豆 リッチブレンド（ドリップコーヒーファクトリー rich-500-4）</a></td>
 <td>2,980円〜（2026-12-08確認）</td>
@@ -149,7 +163,7 @@
 <td>商品名に特徴の記載なし</td>
 <td>自宅用コーヒーを探す人</td>
 <td>少量で試したい人（最小1kgのため）</td>
-<td><a class="btn2" href="../item/8bcab1f7d1.html">詳細を比較する</a><a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdripcoffee%2Frich-500-4" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
+<td><a class="btn2" href="../item/8bcab1f7d1.html">詳細を比較する</a><a class="btn" data-pos="detail" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdripcoffee%2Frich-500-4" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
 <tr><td class="no">9</td>
 <td class="pn"><a href="../item/76aaafb523.html">前田珈琲 レギュラーコーヒー4大ブレンドお試し飲み比べセット</a></td>
 <td>3,440円（2026-12-08確認）</td>
@@ -160,7 +174,7 @@
 <td>お試し／飲み比べ</td>
 <td>複数の豆を少量ずつ飲み比べたい人</td>
 <td>リピート購入したい人（初回購入限定の商品です）</td>
-<td><a class="btn2" href="../item/76aaafb523.html">詳細を比較する</a><a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaedacoffee%2F736" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
+<td><a class="btn2" href="../item/76aaafb523.html">詳細を比較する</a><a class="btn" data-pos="detail" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaedacoffee%2F736" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
 <tr><td class="no">10</td>
 <td class="pn"><a href="../item/1411182437.html">カフェインレスドリップコーヒー「デカフェ モカ」</a></td>
 <td>3,564円〜（2026-12-08確認）</td>
@@ -171,7 +185,7 @@
 <td>カフェインレス</td>
 <td>カフェインを控えたい人</td>
 <td>カフェイン入りを求める人／豆・粉の形で買いたい人</td>
-<td><a class="btn2" href="../item/1411182437.html">詳細を比較する</a><a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsujimoto%2Fdc-cm100p" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
+<td><a class="btn2" href="../item/1411182437.html">詳細を比較する</a><a class="btn" data-pos="detail" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsujimoto%2Fdc-cm100p" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
 <tr><td class="no">11</td>
 <td class="pn"><a href="../item/f96c7880b2.html">ドリップコーヒーファクトリー 5種飲み比べアソート100杯</a></td>
 <td>4,199円（2026-12-08確認）</td>
@@ -182,7 +196,7 @@
 <td>飲み比べ</td>
 <td>複数の豆を少量ずつ飲み比べたい人</td>
 <td>豆・粉を自分で淹れたい人（ドリップバッグのみの商品です）</td>
-<td><a class="btn2" href="../item/f96c7880b2.html">詳細を比較する</a><a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdripcoffee%2F0400003241910" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
+<td><a class="btn2" href="../item/f96c7880b2.html">詳細を比較する</a><a class="btn" data-pos="detail" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdripcoffee%2F0400003241910" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
 <tr><td class="no">12</td>
 <td class="pn"><a href="../item/67d52c3a73.html">澤井珈琲 選べる 極上のコーヒー福袋 やくも</a></td>
 <td>4,499円（2026-12-09確認）</td>
@@ -193,7 +207,7 @@
 <td>商品名に特徴の記載なし</td>
 <td>内容おまかせで量をまとめ買いしたい人</td>
 <td>中身を自分で選びたい人</td>
-<td><a class="btn2" href="../item/67d52c3a73.html">詳細を比較する</a><a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2F483533" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
+<td><a class="btn2" href="../item/67d52c3a73.html">詳細を比較する</a><a class="btn" data-pos="detail" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsawaicoffee-tea%2F483533" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
 <tr><td class="no">13</td>
 <td class="pn"><a href="../item/64bea3b44f.html">VIDYA インドネシア ロブスタ種AP-1 コーヒー豆 2kg 500g×4袋</a></td>
 <td>4,968円（2026-12-09確認）</td>
@@ -204,7 +218,7 @@
 <td>商品名に特徴の記載なし</td>
 <td>自宅用コーヒーを探す人</td>
 <td>未確認</td>
-<td><a class="btn2" href="../item/64bea3b44f.html">詳細を比較する</a><a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falphasynodia%2Fcoffee_indonesia_ap1_500gx4" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
+<td><a class="btn2" href="../item/64bea3b44f.html">詳細を比較する</a><a class="btn" data-pos="detail" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Falphasynodia%2Fcoffee_indonesia_ap1_500gx4" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
 <tr><td class="no">14</td>
 <td class="pn"><a href="../item/73f536975e.html">DripTrip コーヒー豆 2kg 20種×焙煎で120通り 自家焙煎 注文後焙煎</a></td>
 <td>5,540円〜（2026-12-09確認）</td>
@@ -215,7 +229,7 @@
 <td>商品名に特徴の記載なし</td>
 <td>自宅用コーヒーを探す人</td>
 <td>未確認</td>
-<td><a class="btn2" href="../item/73f536975e.html">詳細を比較する</a><a class="btn" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaisen-coffee%2Fcoffee-2kg" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
+<td><a class="btn2" href="../item/73f536975e.html">詳細を比較する</a><a class="btn" data-pos="detail" href="https://hb.afl.rakuten.co.jp/hgc/5a2f2532.85b0ee1c.5a2f2533.b4e816de/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fdaisen-coffee%2Fcoffee-2kg" rel="nofollow sponsored noopener" target="_blank">楽天市場で価格・在庫を確認</a></td></tr>
 </tbody>
 </table></div>
 <h2>容量・形態で選ぶ｜価格を確認できていないコーヒー豆・ドリップ</h2>
@@ -269,7 +283,7 @@
 </tbody>
 </table></div>
 <p>コーヒーを含むカテゴリ全体の比較は<a href="../category/food.html">食品・グルメのおすすめ比較</a>、並び順の一覧は<a href="../ranking/food.html">食品・グルメのランキング</a>もご覧ください。</p>
-<div class="endcta"><strong>最終確認｜候補の価格・在庫を販売店で確認する</strong><br><a class="btn" href="https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fdaisen-coffee%252Fcoffee-select-001" rel="nofollow sponsored noopener" target="_blank">DripTrip コーヒー豆お試しセット100g×3…の価格・在庫を確認</a><a class="btn" href="https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fcoffee-maru%252Fmalawi_200" rel="nofollow sponsored noopener" target="_blank">コーヒー豆 マラウィ ベルベットモンキーの価格・在庫を確認</a><a class="btn" href="https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fkkbussan%252Fbib101" rel="nofollow sponsored noopener" target="_blank">コーヒー豆 500g〜 4種ブレンド（GURAMU …の価格・在庫を確認</a><img src="https://www17.a8.net/0.gif?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM" width="1" height="1" alt=""></div>
+<div class="endcta"><strong>最終確認｜候補の価格・在庫を販売店で確認する</strong><br><a class="btn" data-pos="tail" href="https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fdaisen-coffee%252Fcoffee-select-001" rel="nofollow sponsored noopener" target="_blank">DripTrip コーヒー豆お試しセット100g×3…の価格・在庫を確認</a><a class="btn" data-pos="tail" href="https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fcoffee-maru%252Fmalawi_200" rel="nofollow sponsored noopener" target="_blank">コーヒー豆 マラウィ ベルベットモンキーの価格・在庫を確認</a><a class="btn" data-pos="tail" href="https://rpx.a8.net/svt/ejp?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM&amp;rakuten=y&amp;a8ejpredirect=https%3A%2F%2Fhb.afl.rakuten.co.jp%2Fhgc%2F5a2f2532.85b0ee1c.5a2f2533.b4e816de%2F%3Fpc%3Dhttps%253A%252F%252Fitem.rakuten.co.jp%252Fkkbussan%252Fbib101" rel="nofollow sponsored noopener" target="_blank">コーヒー豆 500g〜 4種ブレンド（GURAMU …の価格・在庫を確認</a><img src="https://www17.a8.net/0.gif?a8mat=4BILSO+8FN3AQ+2HOM+6C1VM" width="1" height="1" alt=""></div>
 <h2>よくある質問</h2>
 <div class="faq"><details><summary>Q. コーヒー豆のお試しセットは何を基準に選べばいいですか？</summary><p class="ans">容量（飲み切る期間に合うか）、形態（豆・粉・ドリップバッグのどれか）、送料込みの総額の3点です。味の好みは実際に飲むまで分からないため、最初は100g前後の少量セットで、自分の飲むペースと好みの焙煎度（浅煎り〜深煎り）を掴むのが失敗しにくい順番です。</p></details><details><summary>Q. 豆のまま・粉・ドリップバッグはどう違いますか？</summary><p class="ans">豆のままはミルが必要ですが、淹れる直前に挽けます。粉は道具が少なくて済む代わりに、開封後は香りが抜けやすいので早めに飲み切る前提になります。ドリップバッグは1杯分ずつ個包装で道具がほぼ要りませんが、1杯あたりの単価は上がりやすい傾向があります。</p></details><details><summary>Q. 焙煎の鮮度はどう確認すればいいですか？</summary><p class="ans">焙煎日や「注文を受けてから焙煎」といった表記が商品ページにあるかを確認してください。このガイドに載せた商品のうち、焙煎日の表記を当サイトで確認できていないものは、その前提では選ばず、購入前に各商品ページで確認してください。開封後は密閉して保管し、早めに飲み切ることが前提です。</p></details><details><summary>Q. 大容量（1kgなど）と少量のお試しはどちらが向いていますか？</summary><p class="ans">1杯あたりの豆は10g前後が一般的な目安なので、100gは約10杯分です。毎日飲んで消費が速い人は大容量の方が単価で有利なことが多い一方、飲み切るのに時間がかかる容量は鮮度の面で不利になります。まず少量でペースを掴み、消費が速いと分かってから大容量に移る方が無駄がありません。</p></details><details><summary>Q. 価格に幅があるのはなぜですか？</summary><p class="ans">選ぶ豆の種類・容量・セット内容で価格が変わるためです。たとえば楽天アフィリエイトのレポートで購入が確認できたDripTripのお試しセットは1,480円〜（2026-12-07確認）で送料無料でした。このページの価格はいずれも確認した時点の表示で、セールやクーポンで変動します。最終的な価格・送料は楽天市場の商品ページでご確認ください。</p></details></div>
 </main>
