@@ -26,6 +26,10 @@ try{var sc=new URLSearchParams(location.search).get('src');
 var OK=['fc2-e1','fc2-e2','fc2-e3'];
 if(sc){ORG=OK.indexOf(sc)>=0?'code:'+sc:'src:invalid';}}catch(e){}
 send('t=page&path='+encodeURIComponent(location.pathname)+'&org='+encodeURIComponent(ORG));
+if(ORG.indexOf('code:')===0){var code=ORG.slice(5);
+document.addEventListener('DOMContentLoaded',function(){
+document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href')||'';
+if(/(^|\/)item\/[0-9a-f]+\.html$/.test(h)){a.setAttribute('href',h+'?src='+code);}});});}
 document.addEventListener('click',function(ev){var a=ev.target.closest('a');if(!a)return;
 var h=a.getAttribute('href')||'';
 var route=h.indexOf('af.moshimo.com')>=0?'moshimo':h.indexOf('hb.afl.rakuten.co.jp')>=0?'rakuten-hgc':(h.indexOf('a8.net')>=0?'a8':null);
