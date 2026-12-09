@@ -19,12 +19,13 @@
    links and measurement IDs are untouched. */
 (function(){var EP='';if(!EP)return;
 function send(p){try{navigator.sendBeacon(EP+'?'+p);}catch(e){}}
-send('t=page&path='+encodeURIComponent(location.pathname)+'&ref='+encodeURIComponent(document.referrer||''));
+var ORG=document.referrer||'';
+send('t=page&path='+encodeURIComponent(location.pathname)+'&ref='+encodeURIComponent(ORG));
 document.addEventListener('click',function(ev){var a=ev.target.closest('a');if(!a)return;
 var h=a.getAttribute('href')||'';
 var route=h.indexOf('af.moshimo.com')>=0?'moshimo':h.indexOf('hb.afl.rakuten.co.jp')>=0?'rakuten-hgc':(h.indexOf('a8.net')>=0?'a8':null);
 if(!route)return;var pos=a.getAttribute('data-pos')||'page';
-send('t=click&path='+encodeURIComponent(location.pathname)+'&pos='+pos+'&route='+route);});})();
+send('t=click&path='+encodeURIComponent(location.pathname)+'&pos='+pos+'&route='+route+'&ref='+encodeURIComponent(ORG));});})();
 </script>
 </head>
 <body>
