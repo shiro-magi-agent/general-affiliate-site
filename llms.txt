@@ -4,11 +4,11 @@
 
 - サイトURL: https://kurashi-select.netlify.app/index.html
 - 商品数: 1158件
-- 最終更新: 2026-12-11
+- 最終更新: 2026-12-12
 
 ## カテゴリ別 比較ページ
 - [本・マンガ・雑誌のおすすめ比較](https://kurashi-select.netlify.app/category/books.html)（36件）／[ランキング](https://kurashi-select.netlify.app/ranking/books.html)
-- [ゲーム・ホビーのおすすめ比較](https://kurashi-select.netlify.app/category/games.html)（20件）／[ランキング](https://kurashi-select.netlify.app/ranking/games.html)
+- [ゲーム・ホビーのおすすめ比較](https://kurashi-select.netlify.app/category/games.html)（19件）／[ランキング](https://kurashi-select.netlify.app/ranking/games.html)
 - [ペット用品のおすすめ比較](https://kurashi-select.netlify.app/category/pet.html)（49件）／[ランキング](https://kurashi-select.netlify.app/ranking/pet.html)
 - [キッズ・ベビーのおすすめ比較](https://kurashi-select.netlify.app/category/baby.html)（14件）／[ランキング](https://kurashi-select.netlify.app/ranking/baby.html)
 - [車用品・バイクのおすすめ比較](https://kurashi-select.netlify.app/category/car.html)（15件）／[ランキング](https://kurashi-select.netlify.app/ranking/car.html)
@@ -16,21 +16,21 @@
 - [楽器のおすすめ比較](https://kurashi-select.netlify.app/category/instrument.html)（22件）／[ランキング](https://kurashi-select.netlify.app/ranking/instrument.html)
 - [カメラ・AV機器のおすすめ比較](https://kurashi-select.netlify.app/category/camera.html)（29件）／[ランキング](https://kurashi-select.netlify.app/ranking/camera.html)
 - [PC・デスク周りのおすすめ比較](https://kurashi-select.netlify.app/category/pc.html)（33件）／[ランキング](https://kurashi-select.netlify.app/ranking/pc.html)
-- [スポーツ・アウトドアのおすすめ比較](https://kurashi-select.netlify.app/category/sports.html)（55件）／[ランキング](https://kurashi-select.netlify.app/ranking/sports.html)
+- [スポーツ・アウトドアのおすすめ比較](https://kurashi-select.netlify.app/category/sports.html)（54件）／[ランキング](https://kurashi-select.netlify.app/ranking/sports.html)
 - [健康・介護・医療のおすすめ比較](https://kurashi-select.netlify.app/category/health.html)（17件）／[ランキング](https://kurashi-select.netlify.app/ranking/health.html)
-- [美容・コスメのおすすめ比較](https://kurashi-select.netlify.app/category/beauty.html)（51件）／[ランキング](https://kurashi-select.netlify.app/ranking/beauty.html)
+- [美容・コスメのおすすめ比較](https://kurashi-select.netlify.app/category/beauty.html)（49件）／[ランキング](https://kurashi-select.netlify.app/ranking/beauty.html)
 - [ファッション・バッグ・靴のおすすめ比較](https://kurashi-select.netlify.app/category/fashion.html)（52件）／[ランキング](https://kurashi-select.netlify.app/ranking/fashion.html)
 - [時計・ジュエリーのおすすめ比較](https://kurashi-select.netlify.app/category/watch.html)（13件）／[ランキング](https://kurashi-select.netlify.app/ranking/watch.html)
 - [文房具・オフィスのおすすめ比較](https://kurashi-select.netlify.app/category/stationery.html)（31件）／[ランキング](https://kurashi-select.netlify.app/ranking/stationery.html)
 - [旅行用品のおすすめ比較](https://kurashi-select.netlify.app/category/travel.html)（20件）／[ランキング](https://kurashi-select.netlify.app/ranking/travel.html)
 - [園芸・ガーデニングのおすすめ比較](https://kurashi-select.netlify.app/category/garden.html)（16件）／[ランキング](https://kurashi-select.netlify.app/ranking/garden.html)
-- [キッチン・調理用品のおすすめ比較](https://kurashi-select.netlify.app/category/kitchen.html)（86件）／[ランキング](https://kurashi-select.netlify.app/ranking/kitchen.html)
-- [スイーツ・お菓子のおすすめ比較](https://kurashi-select.netlify.app/category/sweets.html)（52件）／[ランキング](https://kurashi-select.netlify.app/ranking/sweets.html)
-- [食品・グルメのおすすめ比較](https://kurashi-select.netlify.app/category/food.html)（200件）／[ランキング](https://kurashi-select.netlify.app/ranking/food.html)
+- [キッチン・調理用品のおすすめ比較](https://kurashi-select.netlify.app/category/kitchen.html)（77件）／[ランキング](https://kurashi-select.netlify.app/ranking/kitchen.html)
+- [スイーツ・お菓子のおすすめ比較](https://kurashi-select.netlify.app/category/sweets.html)（51件）／[ランキング](https://kurashi-select.netlify.app/ranking/sweets.html)
+- [食品・グルメのおすすめ比較](https://kurashi-select.netlify.app/category/food.html)（208件）／[ランキング](https://kurashi-select.netlify.app/ranking/food.html)
 - [家電のおすすめ比較](https://kurashi-select.netlify.app/category/appliance.html)（44件）／[ランキング](https://kurashi-select.netlify.app/ranking/appliance.html)
-- [日用品・生活雑貨のおすすめ比較](https://kurashi-select.netlify.app/category/daily.html)（34件）／[ランキング](https://kurashi-select.netlify.app/ranking/daily.html)
+- [日用品・生活雑貨のおすすめ比較](https://kurashi-select.netlify.app/category/daily.html)（35件）／[ランキング](https://kurashi-select.netlify.app/ranking/daily.html)
 - [インテリア・収納・寝具のおすすめ比較](https://kurashi-select.netlify.app/category/interior.html)（65件）／[ランキング](https://kurashi-select.netlify.app/ranking/interior.html)
-- [その他・セレクトのおすすめ比較](https://kurashi-select.netlify.app/category/other.html)（187件）／[ランキング](https://kurashi-select.netlify.app/ranking/other.html)
+- [その他・セレクトのおすすめ比較](https://kurashi-select.netlify.app/category/other.html)（192件）／[ランキング](https://kurashi-select.netlify.app/ranking/other.html)
 
 ## 比較ガイド
 - [収納ボックス おすすめ比較｜5面開き・キャスター付き・折りたたみの選び方](https://kurashi-select.netlify.app/guide/storage-box.html)
