@@ -4,7 +4,7 @@
 
 - サイトURL: https://kurashi-select.netlify.app/index.html
 - 商品数: 1158件
-- 最終更新: 2026-12-12
+- 最終更新: 2026-12-13
 
 ## カテゴリ別 比較ページ
 - [本・マンガ・雑誌のおすすめ比較](https://kurashi-select.netlify.app/category/books.html)（36件）／[ランキング](https://kurashi-select.netlify.app/ranking/books.html)
