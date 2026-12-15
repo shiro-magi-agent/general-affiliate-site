@@ -1,48 +1,37 @@
 {
- "generated_at": "2026-12-14",
+ "generated_at": "2026-12-15",
  "changes": [
   {
-   "key": "https://item.rakuten.co.jp/thinkrich/sk04226",
+   "key": "https://item.rakuten.co.jp/rack-kan/i111860",
    "field": "price_jpy",
    "old": null,
-   "new": 1638,
-   "checked_at": "2026-12-14",
+   "new": 3000,
+   "checked_at": "2026-12-15",
    "evidence": {
-    "source": "カシオ F-91W-1JH。楽天市場対象商品ページのライブ表示で価格・送料無料を確認（離島・一部地域は追加送料の場合あり、額は未確認）",
-    "checked_at": "2026-12-14"
+    "source": "アイリスオーヤマ ベジタブルプランター深型650。楽天市場対象商品ページのライブ表示でグリーン選択時3,000円・送料無料を確認（離島・一部地域は追加送料の場合あり、額は未確認）",
+    "checked_at": "2026-12-15"
    }
   },
   {
-   "key": "https://item.rakuten.co.jp/kai/000ab5156/?variantId=000ab5156",
+   "key": "https://item.rakuten.co.jp/kadonodouguya/031-004",
    "field": "price_jpy",
    "old": null,
-   "new": 4950,
-   "checked_at": "2026-12-14",
+   "new": 1780,
+   "checked_at": "2026-12-15",
    "evidence": {
-    "source": "貝印 関孫六 匠創 三徳包丁165mm AB5156。楽天市場対象商品ページのライブ表示で価格・送料無料を確認（離島・一部地域は追加送料の場合あり、額は未確認）",
-    "checked_at": "2026-12-14"
+    "source": "近正 花鋏。楽天市場対象商品ページのライブ表示で単一価格・送料無料を確認（離島・一部地域は追加送料の場合あり、額は未確認）",
+    "checked_at": "2026-12-15"
    }
   },
   {
-   "key": "https://item.rakuten.co.jp/idea-happy-life/10007467",
+   "key": "https://item.rakuten.co.jp/kajoen/24green05sans",
    "field": "price_jpy",
    "old": null,
-   "new": 2980,
-   "checked_at": "2026-12-14",
+   "new": 1980,
+   "checked_at": "2026-12-15",
    "evidence": {
-    "source": "ナガオ 燕三条 三徳包丁 刃渡り16.5cm。楽天市場対象商品ページのライブ表示で価格・送料無料を確認（離島・一部地域は追加送料の場合あり、額は未確認）",
-    "checked_at": "2026-12-14"
-   }
-  },
-  {
-   "key": "https://item.rakuten.co.jp/cranes/0740005",
-   "field": "price_jpy",
-   "old": null,
-   "new": 3200,
-   "checked_at": "2026-12-14",
-   "evidence": {
-    "source": "ヴェルダンS 三徳包丁165mm。楽天市場対象商品ページのライブ表示で価格を確認。配送欄に送料無料と3,980円以上で送料無料の両表示があり、送料込み総額は断定しない",
-    "checked_at": "2026-12-14"
+    "source": "観葉植物サンスベリア。楽天市場対象商品ページのライブ表示で5号ラッピングなし1,980円・送料890円を確認。タイプとラッピングで価格が変わるため総額は選択で変わる。北海道・沖縄配送不可の明記あり",
+    "checked_at": "2026-12-15"
    }
   }
  ]
