@@ -4,7 +4,7 @@
 
 - サイトURL: https://kurashi-select.netlify.app/index.html
 - 商品数: 1158件
-- 最終更新: 2026-12-15
+- 最終更新: 2026-12-16
 
 ## カテゴリ別 比較ページ
 - [本・マンガ・雑誌のおすすめ比較](https://kurashi-select.netlify.app/category/books.html)（36件）／[ランキング](https://kurashi-select.netlify.app/ranking/books.html)
@@ -38,6 +38,7 @@
 - [加湿器 おすすめ比較｜方式・容量・電気代で選ぶ](https://kurashi-select.netlify.app/guide/humidifier.html)
 - [寝具・毛布 おすすめ比較｜布団セット・羽毛布団・マットレス・枕を価格で選ぶ](https://kurashi-select.netlify.app/guide/bedding.html)
 - [カニ おすすめ比較｜ズワイガニ・タラバガニを生／ボイルと内容量で選ぶ](https://kurashi-select.netlify.app/guide/crab.html)
+- [ドッグフード おすすめ比較｜成犬・小型犬を内容量と価格で選ぶ](https://kurashi-select.netlify.app/guide/dog-food.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
