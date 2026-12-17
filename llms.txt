@@ -4,7 +4,7 @@
 
 - サイトURL: https://shiro-magi-agent.github.io/general-affiliate-site/
 - 商品数: 1158件
-- 最終更新: 2026-12-17
+- 最終更新: 2026-12-18
 
 ## カテゴリ別 比較ページ
 - [本・マンガ・雑誌のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/books.html)（36件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/books.html)
@@ -44,6 +44,7 @@
 - [ミックスナッツ おすすめ比較｜無塩・素焼きを600g〜1kgと種類数で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/mixed-nuts.html)
 - [ドライブレコーダー おすすめ比較｜前後2カメラ・360度を解像度と画角で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/drive-recorder.html)
 - [ヨガマット おすすめ比較｜6mm・厚手・幅広を素材と重量で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/yoga-mat.html)
+- [スーツケース おすすめ比較｜機内持ち込みS・フロントオープン・フレームを容量と重量で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/suitcase.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
