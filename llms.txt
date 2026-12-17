@@ -2,9 +2,9 @@
 
 > 楽天市場で実際にピックアップした日用品・家電・キッチン用品・食品などの商品を、カテゴリ別の比較・ランキングと用途別ガイドで紹介する一般アフィリエイトサイトです。
 
-- サイトURL: https://shiro-magi-agent.github.io/general-affiliate-site/index.html
+- サイトURL: https://shiro-magi-agent.github.io/general-affiliate-site/
 - 商品数: 1158件
-- 最終更新: 2026-12-16
+- 最終更新: 2026-12-17
 
 ## カテゴリ別 比較ページ
 - [本・マンガ・雑誌のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/books.html)（36件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/books.html)
