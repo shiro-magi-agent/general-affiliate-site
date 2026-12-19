@@ -1,4 +1,38 @@
 {
- "generated_at": "2026-12-18",
- "changes": []
+ "generated_at": "2026-12-19",
+ "changes": [
+  {
+   "key": "https://item.rakuten.co.jp/piano-plaza/casio_pxs1100bk_ks_bh",
+   "field": "price_jpy",
+   "old": null,
+   "new": 59400,
+   "checked_at": "2026-12-19",
+   "evidence": {
+    "source": "カシオ プリヴィア PX-S1100 本体標準色（BK/WE/RD）の税込価格59,400円が、島村楽器複数店・ヨドバシ.com・JRE MALLビックカメラの表示で一致したことを2026-12-19に検索経由で確認。MB色は別価格例があるため対象外。送料は対象ショップ表示で確定していないため送料込み総額は断定しない",
+    "checked_at": "2026-12-19"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/natural-living/u650747",
+   "field": "price_jpy",
+   "old": null,
+   "new": 74690,
+   "checked_at": "2026-12-19",
+   "evidence": {
+    "source": "サイベックス メリオ カーボン 2026 本体単体。楽天市場の販売表示74,690円（税込）が複数出典（2026-12-07時点の紹介ほか）で一致したことを2026-12-19に検索経由で確認。セット構成品は別価格のため対象外。送料は対象ショップ表示で確定していないため送料込み総額は断定しない",
+    "checked_at": "2026-12-19"
+   }
+  },
+  {
+   "key": "https://item.rakuten.co.jp/astroproducts/p-tools-74set",
+   "field": "price_jpy",
+   "old": null,
+   "new": 15400,
+   "checked_at": "2026-12-19",
+   "evidence": {
+    "source": "アストロプロダクツ ツールセット74点組（TS193/TS194）。アストロプロダクツ楽天市場店の価格15,400円（税込）を紹介2件（2026-11-06確認・2026-11-27確認）で一致確認し2026-12-19に照合。送料の扱いは出典で表示が割れたため送料込み総額は断定しない",
+    "checked_at": "2026-12-19"
+   }
+  }
+ ]
 }
