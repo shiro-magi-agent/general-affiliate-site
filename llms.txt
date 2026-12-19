@@ -4,7 +4,7 @@
 
 - サイトURL: https://shiro-magi-agent.github.io/general-affiliate-site/
 - 商品数: 1158件
-- 最終更新: 2026-12-18
+- 最終更新: 2026-12-19
 
 ## カテゴリ別 比較ページ
 - [本・マンガ・雑誌のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/books.html)（36件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/books.html)
@@ -53,6 +53,7 @@
 - [ヘアドライヤー おすすめ比較｜風量・消費電力・重量を明記で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/hair-dryer.html)
 - [コードレス掃除機 おすすめ比較｜軽量スティックとハンディを運転時間と集じん方式で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/cordless-vacuum.html)
 - [ワイヤレスマウス おすすめ比較｜トラックボール・静音・充電式を接続と電池で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/wireless-mouse.html)
+- [炊飯器 おすすめ比較｜5.5合IHと圧力IHを内釜と炊き分けで選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/rice-cooker.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
