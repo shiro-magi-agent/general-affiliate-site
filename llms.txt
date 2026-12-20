@@ -4,7 +4,7 @@
 
 - サイトURL: https://shiro-magi-agent.github.io/general-affiliate-site/
 - 商品数: 1158件
-- 最終更新: 2026-12-19
+- 最終更新: 2026-12-20
 
 ## カテゴリ別 比較ページ
 - [本・マンガ・雑誌のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/books.html)（36件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/books.html)
@@ -55,6 +55,7 @@
 - [ワイヤレスマウス おすすめ比較｜トラックボール・静音・充電式を接続と電池で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/wireless-mouse.html)
 - [炊飯器 おすすめ比較｜5.5合IHと圧力IHを内釜と炊き分けで選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/rice-cooker.html)
 - [モニターアーム おすすめ比較｜ガス・メカニカルを耐荷重と取り付け方式で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/monitor-arm.html)
+- [ロボット掃除機 おすすめ比較｜自動ゴミ収集付きを吸引力・水拭き・本体高さで選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/robot-vacuum.html)
 - [電子ピアノ おすすめ比較｜据え置き88鍵盤とポータブルを鍵盤・サイズ・ペダルで選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/digital-piano.html)
 - [プリンター おすすめ比較｜A4インクジェット複合機を自動両面・ADF・カット機能で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/printer.html)
 - [電気ケトル おすすめ比較｜容量0.8〜1.2Lを蒸気レス・転倒お湯もれ防止・消費電力で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/electric-kettle.html)
