@@ -1,37 +1,81 @@
 {
- "generated_at": "2026-12-19",
+ "generated_at": "2026-12-20",
  "changes": [
   {
-   "key": "https://item.rakuten.co.jp/piano-plaza/casio_pxs1100bk_ks_bh",
+   "key": "https://books.rakuten.co.jp/rb/15747423/?variantId=15747423",
    "field": "price_jpy",
    "old": null,
-   "new": 59400,
-   "checked_at": "2026-12-19",
+   "new": 1980,
+   "checked_at": "2026-12-20",
    "evidence": {
-    "source": "カシオ プリヴィア PX-S1100 本体標準色（BK/WE/RD）の税込価格59,400円が、島村楽器複数店・ヨドバシ.com・JRE MALLビックカメラの表示で一致したことを2026-12-19に検索経由で確認。MB色は別価格例があるため対象外。送料は対象ショップ表示で確定していないため送料込み総額は断定しない",
-    "checked_at": "2026-12-19"
+    "source": "FACTFULNESS（日経BP、ISBN9784822289607）。定価1,980円（税込）をオリコン書誌・BOOK☆WALKER・HonyaClub表示で一致確認（2026-12-20検索経由）。送料は対象ページで未確認のため総額は断定しない",
+    "checked_at": "2026-12-20"
    }
   },
   {
-   "key": "https://item.rakuten.co.jp/natural-living/u650747",
+   "key": "https://books.rakuten.co.jp/rb/12570589/?variantId=12570589",
    "field": "price_jpy",
    "old": null,
-   "new": 74690,
-   "checked_at": "2026-12-19",
+   "new": 1760,
+   "checked_at": "2026-12-20",
    "evidence": {
-    "source": "サイベックス メリオ カーボン 2026 本体単体。楽天市場の販売表示74,690円（税込）が複数出典（2026-12-07時点の紹介ほか）で一致したことを2026-12-19に検索経由で確認。セット構成品は別価格のため対象外。送料は対象ショップ表示で確定していないため送料込み総額は断定しない",
-    "checked_at": "2026-12-19"
+    "source": "嫌われる勇気（ダイヤモンド社、ISBN9784478025819）。現行価格1,760円（税込）をヨドバシ.com・Amazon.co.jp・JRE MALL表示で一致確認（2026-12-20検索経由）。旧定価1,650円の書誌情報は使っていない。送料は未確認",
+    "checked_at": "2026-12-20"
    }
   },
   {
-   "key": "https://item.rakuten.co.jp/astroproducts/p-tools-74set",
+   "key": "https://books.rakuten.co.jp/rb/12171241/?variantId=12171241",
    "field": "price_jpy",
    "old": null,
-   "new": 15400,
-   "checked_at": "2026-12-19",
+   "new": 1760,
+   "checked_at": "2026-12-20",
    "evidence": {
-    "source": "アストロプロダクツ ツールセット74点組（TS193/TS194）。アストロプロダクツ楽天市場店の価格15,400円（税込）を紹介2件（2026-11-06確認・2026-11-27確認）で一致確認し2026-12-19に照合。送料の扱いは出典で表示が割れたため送料込み総額は断定しない",
-    "checked_at": "2026-12-19"
+    "source": "伝え方が9割（ダイヤモンド社、ISBN9784478017210）。現行価格1,760円（税込）をヨドバシ.com・dショッピング（HonyaClub）表示で一致確認（2026-12-20検索経由）。送料は未確認",
+    "checked_at": "2026-12-20"
+   }
+  },
+  {
+   "key": "https://books.rakuten.co.jp/rb/12453629/?variantId=12453629",
+   "field": "price_jpy",
+   "old": null,
+   "new": 2420,
+   "checked_at": "2026-12-20",
+   "evidence": {
+    "source": "完訳7つの習慣（キングベアー出版、ISBN9784863940246、ハードカバー）。価格2,420円（税込）をHonyaClub JRE MALL・Amazon.co.jpハードカバー表示で一致確認（2026-12-20検索経由）。新書サイズ版2,178円とは別版。送料は未確認",
+    "checked_at": "2026-12-20"
+   }
+  },
+  {
+   "key": "https://books.rakuten.co.jp/rb/18105164",
+   "field": "price_jpy",
+   "old": null,
+   "new": 594,
+   "checked_at": "2026-12-20",
+   "evidence": {
+    "source": "葬送のフリーレン（14）（小学館少年サンデーコミックス、ISBN9784098540174、通常版）。税込594円をヨドバシ.com・Amazon.co.jp表示で一致確認（2026-12-20検索経由）。特装版1,589円とは別商品。送料は未確認",
+    "checked_at": "2026-12-20"
+   }
+  },
+  {
+   "key": "https://books.rakuten.co.jp/rb/18867263",
+   "field": "price_jpy",
+   "old": null,
+   "new": 572,
+   "checked_at": "2026-12-20",
+   "evidence": {
+    "source": "ONE PIECE 116（集英社ジャンプコミックス、ISBN9784088852348、2026-12-04発売）。税込572円を楽天ブックス商品ページ経由の紹介・ヨドバシ.com・集英社書誌で一致確認（2026-12-20検索経由）。送料は未確認",
+    "checked_at": "2026-12-20"
+   }
+  },
+  {
+   "key": "https://books.rakuten.co.jp/rb/18798062",
+   "field": "price_jpy",
+   "old": null,
+   "new": 1375,
+   "checked_at": "2026-12-20",
+   "evidence": {
+    "source": "ちいかわ なんか小さくてかわいいやつ（9）（講談社、ISBN9784065455531、通常版）。定価1,375円（税込）をオリコン・講談社発表・HonyaClub表示で一致確認（2026-12-20検索経由）。特装版3,410円とは別商品。送料は未確認",
+    "checked_at": "2026-12-20"
    }
   }
  ]
