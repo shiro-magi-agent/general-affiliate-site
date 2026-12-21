@@ -1,81 +1,48 @@
 {
- "generated_at": "2026-12-20",
+ "generated_at": "2026-12-21",
  "changes": [
   {
-   "key": "https://books.rakuten.co.jp/rb/15747423/?variantId=15747423",
+   "key": "https://item.rakuten.co.jp/prokitchen/kd40319",
    "field": "price_jpy",
    "old": null,
-   "new": 1980,
-   "checked_at": "2026-12-20",
+   "new": 3850,
+   "checked_at": "2026-12-21",
    "evidence": {
-    "source": "FACTFULNESS（日経BP、ISBN9784822289607）。定価1,980円（税込）をオリコン書誌・BOOK☆WALKER・HonyaClub表示で一致確認（2026-12-20検索経由）。送料は対象ページで未確認のため総額は断定しない",
-    "checked_at": "2026-12-20"
+    "source": "家事問屋 壁付けキッチンペーパーホルダー KD40319。家事問屋公式の2026年4月価格改定一覧（3,630円→3,850円）と、ichirandatabase掲載のプロキッチン価格3,850円（＋送料690円）が一致",
+    "checked_at": "2026-12-21"
    }
   },
   {
-   "key": "https://books.rakuten.co.jp/rb/12570589/?variantId=12570589",
-   "field": "price_jpy",
-   "old": null,
-   "new": 1760,
-   "checked_at": "2026-12-20",
-   "evidence": {
-    "source": "嫌われる勇気（ダイヤモンド社、ISBN9784478025819）。現行価格1,760円（税込）をヨドバシ.com・Amazon.co.jp・JRE MALL表示で一致確認（2026-12-20検索経由）。旧定価1,650円の書誌情報は使っていない。送料は未確認",
-    "checked_at": "2026-12-20"
-   }
-  },
-  {
-   "key": "https://books.rakuten.co.jp/rb/12171241/?variantId=12171241",
-   "field": "price_jpy",
-   "old": null,
-   "new": 1760,
-   "checked_at": "2026-12-20",
-   "evidence": {
-    "source": "伝え方が9割（ダイヤモンド社、ISBN9784478017210）。現行価格1,760円（税込）をヨドバシ.com・dショッピング（HonyaClub）表示で一致確認（2026-12-20検索経由）。送料は未確認",
-    "checked_at": "2026-12-20"
-   }
-  },
-  {
-   "key": "https://books.rakuten.co.jp/rb/12453629/?variantId=12453629",
+   "key": "https://item.rakuten.co.jp/arco-interior/5016",
    "field": "price_jpy",
    "old": null,
    "new": 2420,
-   "checked_at": "2026-12-20",
+   "checked_at": "2026-12-21",
    "evidence": {
-    "source": "完訳7つの習慣（キングベアー出版、ISBN9784863940246、ハードカバー）。価格2,420円（税込）をHonyaClub JRE MALL・Amazon.co.jpハードカバー表示で一致確認（2026-12-20検索経由）。新書サイズ版2,178円とは別版。送料は未確認",
-    "checked_at": "2026-12-20"
+    "source": "山崎実業 tower 水が流れるスポンジ＆ボトルホルダー（ホワイト）。モノタロウ（税込2,420円）・dショッピング リビングート店（2,420円）・note記事（¥2,420）の3出典が一致。メーカー希望小売価格2,420円（税込）とも一致",
+    "checked_at": "2026-12-21"
    }
   },
   {
-   "key": "https://books.rakuten.co.jp/rb/18105164",
+   "key": "https://item.rakuten.co.jp/yamayuu/yj-3516",
    "field": "price_jpy",
    "old": null,
-   "new": 594,
-   "checked_at": "2026-12-20",
+   "new": 11000,
+   "checked_at": "2026-12-21",
    "evidence": {
-    "source": "葬送のフリーレン（14）（小学館少年サンデーコミックス、ISBN9784098540174、通常版）。税込594円をヨドバシ.com・Amazon.co.jp表示で一致確認（2026-12-20検索経由）。特装版1,589円とは別商品。送料は未確認",
-    "checked_at": "2026-12-20"
+    "source": "山崎実業 tower ハンガーラック キャスター付き 3516。モノタロウ（税込11,000円）・dショッピング リビングート店（11,000円）など複数出典がメーカー希望小売価格11,000円（税込）で一致",
+    "checked_at": "2026-12-21"
    }
   },
   {
-   "key": "https://books.rakuten.co.jp/rb/18867263",
+   "key": "https://item.rakuten.co.jp/yamayuu/yj-4763",
    "field": "price_jpy",
    "old": null,
-   "new": 572,
-   "checked_at": "2026-12-20",
+   "new": 6930,
+   "checked_at": "2026-12-21",
    "evidence": {
-    "source": "ONE PIECE 116（集英社ジャンプコミックス、ISBN9784088852348、2026-12-04発売）。税込572円を楽天ブックス商品ページ経由の紹介・ヨドバシ.com・集英社書誌で一致確認（2026-12-20検索経由）。送料は未確認",
-    "checked_at": "2026-12-20"
-   }
-  },
-  {
-   "key": "https://books.rakuten.co.jp/rb/18798062",
-   "field": "price_jpy",
-   "old": null,
-   "new": 1375,
-   "checked_at": "2026-12-20",
-   "evidence": {
-    "source": "ちいかわ なんか小さくてかわいいやつ（9）（講談社、ISBN9784065455531、通常版）。定価1,375円（税込）をオリコン・講談社発表・HonyaClub表示で一致確認（2026-12-20検索経由）。特装版3,410円とは別商品。送料は未確認",
-    "checked_at": "2026-12-20"
+    "source": "山崎実業 tower ニューズラック 4763。モノタロウ（税込6,930円）・dショッピング（6,930円）の複数出典がメーカー希望小売価格6,930円（税込）で一致",
+    "checked_at": "2026-12-21"
    }
   }
  ]
