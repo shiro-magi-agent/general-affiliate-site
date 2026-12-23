@@ -4,7 +4,7 @@
 
 - サイトURL: https://shiro-magi-agent.github.io/general-affiliate-site/
 - 商品数: 1158件
-- 最終更新: 2026-12-22
+- 最終更新: 2026-12-23
 
 ## カテゴリ別 比較ページ
 - [本・マンガ・雑誌のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/books.html)（36件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/books.html)
