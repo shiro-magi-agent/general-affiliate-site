@@ -4,11 +4,11 @@
 
 - サイトURL: https://shiro-magi-agent.github.io/general-affiliate-site/
 - 商品数: 1158件
-- 最終更新: 2026-12-23
+- 最終更新: 2026-12-24
 
 ## カテゴリ別 比較ページ
 - [本・マンガ・雑誌のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/books.html)（36件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/books.html)
-- [ゲーム・ホビーのおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/games.html)（19件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/games.html)
+- [ゲーム・ホビーのおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/games.html)（18件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/games.html)
 - [ペット用品のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/pet.html)（49件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/pet.html)
 - [キッズ・ベビーのおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/baby.html)（14件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/baby.html)
 - [車用品・バイクのおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/car.html)（15件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/car.html)
@@ -26,7 +26,7 @@
 - [園芸・ガーデニングのおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/garden.html)（16件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/garden.html)
 - [キッチン・調理用品のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/kitchen.html)（77件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/kitchen.html)
 - [スイーツ・お菓子のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/sweets.html)（51件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/sweets.html)
-- [食品・グルメのおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/food.html)（208件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/food.html)
+- [食品・グルメのおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/food.html)（209件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/food.html)
 - [家電のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/appliance.html)（44件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/appliance.html)
 - [日用品・生活雑貨のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/daily.html)（35件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/daily.html)
 - [インテリア・収納・寝具のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/interior.html)（65件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/interior.html)
@@ -38,6 +38,7 @@
 - [加湿器 おすすめ比較｜方式・容量・電気代で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/humidifier.html)
 - [寝具・毛布 おすすめ比較｜布団セット・羽毛布団・マットレス・枕を価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/bedding.html)
 - [毛布・ブランケット おすすめ比較｜シングル・洗える表記・素材と価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/blanket.html)
+- [楽器アクセサリー おすすめ比較｜ギター弦・スタンド・ピアニカを価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/music-accessories.html)
 - [カニ おすすめ比較｜ズワイガニ・タラバガニを生／ボイルと内容量で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/crab.html)
 - [ドッグフード おすすめ比較｜成犬・小型犬を内容量と価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/dog-food.html)
 - [骨取り魚 おすすめ比較｜サバ・銀鮭・ほっけを無塩／減塩と量で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/bone-fish.html)
@@ -83,8 +84,6 @@
 - [シャンプー・ヘアケア おすすめ比較｜セット・詰め替え・ヘアオイルを容量と成分表示で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/hair-care.html)
 - [チーズケーキ おすすめ比較｜ベイクド・スフレ・バスクをサイズと保存で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/cheesecake.html)
 - [園芸・観葉植物 おすすめ比較｜ハイドロカルチャー・プランター・土を価格と配送条件で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/garden.html)
-- [ゴミ箱 おすすめ比較｜35〜45L・ペダル両開き・分別の仕方と価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/dust-box.html)
-- [水筒・タンブラー おすすめ比較｜480〜600ml・保温保冷効力・重量と価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/water-bottle.html)
 - [コーヒーメーカー おすすめ比較｜全自動ドリップ・エスプレッソマシン・非電動ドリッパーを方式で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/coffee-maker.html)
 
 ## その他の購入先（ASP経由）
