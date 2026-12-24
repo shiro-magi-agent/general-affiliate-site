@@ -83,6 +83,7 @@
 - [シャンプー・ヘアケア おすすめ比較｜セット・詰め替え・ヘアオイルを容量と成分表示で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/hair-care.html)
 - [チーズケーキ おすすめ比較｜ベイクド・スフレ・バスクをサイズと保存で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/cheesecake.html)
 - [園芸・観葉植物 おすすめ比較｜ハイドロカルチャー・プランター・土を価格と配送条件で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/garden.html)
+- [ゴミ箱 おすすめ比較｜35〜45L・ペダル両開き・分別の仕方と価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/dust-box.html)
 - [水筒・タンブラー おすすめ比較｜480〜600ml・保温保冷効力・重量と価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/water-bottle.html)
 - [コーヒーメーカー おすすめ比較｜全自動ドリップ・エスプレッソマシン・非電動ドリッパーを方式で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/coffee-maker.html)
 
