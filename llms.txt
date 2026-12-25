@@ -98,3 +98,4 @@
 価格は確認時点の表示であり、セールやクーポン等で変動します。価格を確認できていない商品はフィード上で price_jpy を null とし、推測価格は掲載していません。最新の価格・送料は楽天市場の商品ページでご確認ください。
 - [ベビー用品 おすすめ比較｜哺乳びん・保湿・ベビーカーを価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/baby-goods.html)
 - [衣類ハンガー おすすめ比較｜ステンレス10本・MAWA 40P・滑らないスリムを価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/hanger.html)
+- [折りたたみ傘 おすすめ比較｜sorani 50cm・エスタ 55cm・小宮商店 65cmを価格と大きさで選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/folding-umbrella.html)
