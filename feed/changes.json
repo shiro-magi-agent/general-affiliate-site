@@ -1,59 +1,37 @@
 {
- "generated_at": "2026-12-24",
+ "generated_at": "2026-12-25",
  "changes": [
   {
-   "key": "https://item.rakuten.co.jp/jism/4957812554336-35-29592-n",
+   "key": "https://item.rakuten.co.jp/suruga/dry-tw7650dp",
    "field": "price_jpy",
    "old": null,
-   "new": 5500,
-   "checked_at": "2026-12-24",
+   "new": 15400,
+   "checked_at": "2026-12-25",
    "evidence": {
-    "source": "ヤマハ ピアニカ P-32E ブルー。対象ショップJoshin webの同一商品表示をdショッピング（販売店Joshin）と楽天ミラー表示の2出典で確認し、5,500円（税込）・送料無料が一致（2026-12-24検索経由）",
-    "checked_at": "2026-12-24"
+    "source": "ユピテル DRY-TW7650dP（前後2カメラ・電源直結モデル）。価格15,400円（税込）を、2026年12月時点のWeb調査で最安15,400円とした比較記事と商品紹介ページの表示で一致確認（2026-12-25検索経由）。送料は未確認",
+    "checked_at": "2026-12-25"
    }
   },
   {
-   "key": "https://item.rakuten.co.jp/chuya-online/178",
+   "key": "https://item.rakuten.co.jp/pigeon-shop/1037996",
    "field": "price_jpy",
    "old": null,
-   "new": 1039,
-   "checked_at": "2026-12-24",
+   "new": 2970,
+   "checked_at": "2026-12-25",
    "evidence": {
-    "source": "ERNIE BALL Super Slinky 2223（1セット）。対象ショップchuya-onlineの同一商品表示をdショッピング（販売店chuya-online・商品番号178）で確認し、販売価格1,039円（税込）・送料込みと一致（2026-12-24検索経由）",
-    "checked_at": "2026-12-24"
+    "source": "ピジョン 母乳実感 哺乳びん T-Ester（プラスチック製）240ml。価格改定後のメーカー公式掲載価格2,970円（税込）を、ピジョン公式価格を引用した解説記事（2026-12-14時点）と楽天市場調べの比較記事（2026-12-05時点・2,970円〜）で一致確認（2026-12-25検索経由）。対象ショップはピジョン公式ショップ。送料は未確認",
+    "checked_at": "2026-12-25"
    }
   },
   {
-   "key": "https://item.rakuten.co.jp/gossipstar/bm1279",
+   "key": "https://item.rakuten.co.jp/babycresco/alobaby_09b",
    "field": "price_jpy",
    "old": null,
-   "new": 1990,
-   "checked_at": "2026-12-24",
+   "new": 10980,
+   "checked_at": "2026-12-25",
    "evidence": {
-    "source": "Inbloom 折りたたみバケツ bm1279 15L。価格1,990円（税込）を価格まとめ記事（2026-11-28、楽天市場表示）とYahoo!ショッピング洗い桶ランキング表示の2出典で一致確認（2026-12-24検索経由）。両出典とも送料無料表示だが、店舗共通案内に条件付き送料の記載もあるため送料込み総額は断定しない。クーポン適用後1,791円は採用しない",
-    "checked_at": "2026-12-24"
-   }
-  },
-  {
-   "key": "https://item.rakuten.co.jp/ikebe/582160",
-   "field": "price_jpy",
-   "old": null,
-   "new": 5280,
-   "checked_at": "2026-12-24",
-   "evidence": {
-    "source": "HERCULES ギタースタンド GS414B PLUS。イケベ楽器店公式オンラインストアの同一商品表示2ページで5,280円（税込）が一致（2026-12-24検索経由）。期間限定特価の表示価格で、楽天側ページの価格欄は本文取得では確認できなかった。送料は未確認",
-    "checked_at": "2026-12-24"
-   }
-  },
-  {
-   "key": "https://item.rakuten.co.jp/tamatoshi/200-0012",
-   "field": "price_jpy",
-   "old": null,
-   "new": 2057,
-   "checked_at": "2026-12-24",
-   "evidence": {
-    "source": "TAMATOSHI 折りたたみコンテナ 200-0012（6サイズ・5面開閉）。開始価格2,057円〜をnote記事とichirandatabase収納ボックス一覧の2出典で一致確認（2026-12-24検索経由）。サイズで価格が変わるため単一価格ではない。送料無料の出典表示があるが送料込み総額は断定しない",
-    "checked_at": "2026-12-24"
+    "source": "アロベビー オーガニックミルクローション（ビッグボトル380ml）3本セット。楽天市場表示10,980円（税込・30%OFF表示時、1本あたり3,660円）を、楽天ランキング引用記事（2026-12-05確認）・楽天ブログの商品紹介（2026-12-07時点・送料無料表示）で一致確認（2026-12-25検索経由）。定価15,840円とは別。送料込み総額は注文画面で確認",
+    "checked_at": "2026-12-25"
    }
   }
  ]

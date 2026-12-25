@@ -4,7 +4,7 @@
 
 - サイトURL: https://shiro-magi-agent.github.io/general-affiliate-site/
 - 商品数: 1158件
-- 最終更新: 2026-12-24
+- 最終更新: 2026-12-25
 
 ## カテゴリ別 比較ページ
 - [本・マンガ・雑誌のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/books.html)（36件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/books.html)
@@ -38,7 +38,6 @@
 - [加湿器 おすすめ比較｜方式・容量・電気代で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/humidifier.html)
 - [寝具・毛布 おすすめ比較｜布団セット・羽毛布団・マットレス・枕を価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/bedding.html)
 - [毛布・ブランケット おすすめ比較｜シングル・洗える表記・素材と価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/blanket.html)
-- [楽器アクセサリー おすすめ比較｜ギター弦・スタンド・ピアニカを価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/music-accessories.html)
 - [カニ おすすめ比較｜ズワイガニ・タラバガニを生／ボイルと内容量で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/crab.html)
 - [ドッグフード おすすめ比較｜成犬・小型犬を内容量と価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/dog-food.html)
 - [骨取り魚 おすすめ比較｜サバ・銀鮭・ほっけを無塩／減塩と量で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/bone-fish.html)
@@ -85,8 +84,6 @@
 - [チーズケーキ おすすめ比較｜ベイクド・スフレ・バスクをサイズと保存で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/cheesecake.html)
 - [園芸・観葉植物 おすすめ比較｜ハイドロカルチャー・プランター・土を価格と配送条件で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/garden.html)
 - [コーヒーメーカー おすすめ比較｜全自動ドリップ・エスプレッソマシン・非電動ドリッパーを方式で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/coffee-maker.html)
-- [バスタオル おすすめ比較｜綿100%厚手・今治・マイクロファイバー速乾をサイズと価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/towel.html)
-- [ルームシューズ・スリッパ おすすめ比較｜かかとありメッシュ・断熱撥水・フェイクレザーをサイズと価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/room-shoes.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
@@ -99,6 +96,4 @@
 
 ## 価格について
 価格は確認時点の表示であり、セールやクーポン等で変動します。価格を確認できていない商品はフィード上で price_jpy を null とし、推測価格は掲載していません。最新の価格・送料は楽天市場の商品ページでご確認ください。
-- [ランドリーバスケット・洗濯カゴ おすすめ比較｜折りたたみ45L・スタッキング・キャスター付きスリムを容量と価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/laundry-basket.html)
-- [ピンチハンガー・洗濯ハンガー おすすめ比較｜ステンレス42・日本製46・プラスチック42ピンチを価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/pinch-hanger.html)
-- [電動ドライバー おすすめ比較｜47点セット280g・ボッシュIXO7・PUSHDRIVEを価格とトルクで選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/electric-screwdriver.html)
+- [ベビー用品 おすすめ比較｜哺乳びん・保湿・ベビーカーを価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/baby-goods.html)
