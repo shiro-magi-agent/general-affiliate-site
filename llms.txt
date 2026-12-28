@@ -4,7 +4,7 @@
 
 - サイトURL: https://shiro-magi-agent.github.io/general-affiliate-site/
 - 商品数: 1158件
-- 最終更新: 2026-12-27
+- 最終更新: 2026-12-28
 
 ## カテゴリ別 比較ページ
 - [本・マンガ・雑誌のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/books.html)（36件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/books.html)
@@ -48,7 +48,7 @@
 - [ドライブレコーダー おすすめ比較｜前後2カメラ・360度を解像度と画角で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/drive-recorder.html)
 - [ヨガマット おすすめ比較｜6mm・厚手・幅広を素材と重量で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/yoga-mat.html)
 - [スーツケース おすすめ比較｜機内持ち込みS・フロントオープン・フレームを容量と重量で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/suitcase.html)
-- [空気清浄機 おすすめ比較｜加湿付き・31畳・6畳コンパクトを畳数とサイズで選ぶ【価格確認済み3件】](https://shiro-magi-agent.github.io/general-affiliate-site/guide/air-purifier.html)
+- [空気清浄機 おすすめ比較｜加湿付き・31畳・6畳コンパクトを畳数とサイズで選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/air-purifier.html)
 - [電気毛布 おすすめ比較｜敷き・掛け敷き兼用をサイズとタイマーで選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/electric-blanket.html)
 - [電動歯ブラシ おすすめ比較｜ソニッケアーとオーラルBを方式・同梱ブラシ・充電で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/electric-toothbrush.html)
 - [ワイヤレスキーボード おすすめ比較｜テンキー・接続方式・電池寿命で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/wireless-keyboard.html)
@@ -92,6 +92,8 @@
 - [布団クリーナー おすすめ比較｜アイリスオーヤマ FCA-22H-C・FCA-13-Cとレイコップ Renny RJS2-100を電源方式・たたき回数・重さで選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/futon-cleaner.html)
 - [電気圧力鍋 おすすめ比較｜アイリスオーヤマ PMPC-MB4-C・シロカ SP-2DP251とティファール CY8741JPを調理容量・最高圧力・サイズで選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/electric-pressure-cooker.html)
 - [こたつ おすすめ比較｜正方形70cm・長方形120cm・速暖ハロゲン600Wの3件を天板サイズ・消費電力・ヒーターで選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/kotatsu.html)
+- [ホットカーペット おすすめ比較｜TEKNOS本体・山善フローリング調・洗える80×180cmの3件を畳数とサイズ・消費電力・機能で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/hot-carpet.html)
+- [電子レンジ おすすめ比較｜アイリスオーヤマ18Lフラット・山善17Lターンテーブル・パナソニック26Lオーブンレンジの3件を庫内容量・出力・庫内タイプで選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/microwave.html)
 
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
@@ -104,5 +106,3 @@
 
 ## 価格について
 価格は確認時点の表示であり、セールやクーポン等で変動します。価格を確認できていない商品はフィード上で price_jpy を null とし、推測価格は掲載していません。最新の価格・送料は楽天市場の商品ページでご確認ください。
-- [ホットカーペット おすすめ比較｜TEKNOS本体・山善フローリング調・洗える80×180cmの3件を畳数とサイズ・消費電力・機能で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/hot-carpet.html)
-- [電子レンジ おすすめ比較｜アイリスオーヤマ18Lフラット・山善17Lターンテーブル・パナソニック26Lオーブンレンジの3件を庫内容量・出力・庫内タイプで選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/microwave.html)

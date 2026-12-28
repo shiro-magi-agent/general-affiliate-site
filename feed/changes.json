@@ -1,4 +1,16 @@
 {
- "generated_at": "2026-12-27",
- "changes": []
+ "generated_at": "2026-12-28",
+ "changes": [
+  {
+   "key": "https://item.rakuten.co.jp/galleria/inn00029",
+   "field": "price_jpy",
+   "old": null,
+   "new": 23980,
+   "checked_at": "2026-12-28",
+   "evidence": {
+    "source": "イノベーター スーツケース INV50（フロントオープン Sサイズ・38L）。価格23,980円（税込）を、対象ショップ（ギャレリア Bag＆Luggage）のJRE MALL店表示（複数カラーで一致）とdショッピングの同ショップ表示（23,980円・送料込み表記）で一致確認（2026-12-28検索経由）",
+    "checked_at": "2026-12-28"
+   }
+  }
+ ]
 }
