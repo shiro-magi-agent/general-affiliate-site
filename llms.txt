@@ -3,8 +3,8 @@
 > 楽天市場で実際にピックアップした日用品・家電・キッチン用品・食品などの商品を、カテゴリ別の比較・ランキングと用途別ガイドで紹介する一般アフィリエイトサイトです。
 
 - サイトURL: https://shiro-magi-agent.github.io/general-affiliate-site/
-- 商品数: 1158件
-- 最終更新: 2026-12-29
+- 商品数: 1162件
+- 最終更新: 2026-12-30
 
 ## カテゴリ別 比較ページ
 - [本・マンガ・雑誌のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/books.html)（36件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/books.html)
@@ -19,18 +19,18 @@
 - [スポーツ・アウトドアのおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/sports.html)（54件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/sports.html)
 - [健康・介護・医療のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/health.html)（17件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/health.html)
 - [美容・コスメのおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/beauty.html)（50件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/beauty.html)
-- [ファッション・バッグ・靴のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/fashion.html)（52件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/fashion.html)
+- [ファッション・バッグ・靴のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/fashion.html)（51件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/fashion.html)
 - [時計・ジュエリーのおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/watch.html)（13件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/watch.html)
 - [文房具・オフィスのおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/stationery.html)（30件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/stationery.html)
 - [旅行用品のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/travel.html)（20件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/travel.html)
 - [園芸・ガーデニングのおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/garden.html)（16件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/garden.html)
 - [キッチン・調理用品のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/kitchen.html)（77件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/kitchen.html)
-- [スイーツ・お菓子のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/sweets.html)（51件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/sweets.html)
-- [食品・グルメのおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/food.html)（209件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/food.html)
+- [スイーツ・お菓子のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/sweets.html)（52件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/sweets.html)
+- [食品・グルメのおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/food.html)（210件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/food.html)
 - [家電のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/appliance.html)（44件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/appliance.html)
-- [日用品・生活雑貨のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/daily.html)（35件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/daily.html)
+- [日用品・生活雑貨のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/daily.html)（36件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/daily.html)
 - [インテリア・収納・寝具のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/interior.html)（65件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/interior.html)
-- [その他・セレクトのおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/other.html)（192件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/other.html)
+- [その他・セレクトのおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/other.html)（194件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/other.html)
 
 ## 比較ガイド
 - [収納ボックス おすすめ比較｜5面開き・キャスター付き・折りたたみの選び方](https://shiro-magi-agent.github.io/general-affiliate-site/guide/storage-box.html)
@@ -96,11 +96,6 @@
 - [電子レンジ おすすめ比較｜アイリスオーヤマ18Lフラット・山善17Lターンテーブル・パナソニック26Lオーブンレンジの3件を庫内容量・出力・庫内タイプで選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/microwave.html)
 - [ヘアアイロン（ストレートアイロン） おすすめ比較｜パナソニックEH-HS9J・リファ プロ・絹女LM225の3件を温度調整・プレート・海外対応で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/hair-straightener.html)
 
-- [3,000円以下の暮らしの買い物｜コミック572円・タオル980円・三徳包丁2,980円など価格確認済み47件](https://shiro-magi-agent.github.io/general-affiliate-site/price/under3000.html)
-- [5,000円以下の暮らしの買い物｜コミック572円・万年筆3,098円・三徳包丁4,950円など価格確認済み37件](https://shiro-magi-agent.github.io/general-affiliate-site/price/under5000.html)
-- [10,000円以下の暮らしの買い物（5,000円超）｜ギタースタンド5,280円・土鍋8号5,980円〜・おせち9,780円など価格確認済み11件](https://shiro-magi-agent.github.io/general-affiliate-site/price/under10000.html)
-- [10,000円超の暮らしの買い物 特集｜コーヒー豆10,398円・スーツケース23,980円・電子ピアノ59,400円など価格確認済み19件](https://shiro-magi-agent.github.io/general-affiliate-site/price/over10000.html)
-- [配送制限・地域加算で選ぶ暮らしの買い物 特集｜北海道・沖縄・離島へ届かない商品を先に外す【確認済み表示のみ】](https://shiro-magi-agent.github.io/general-affiliate-site/feature/delivery.html)
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
 - [honto（本・電子書籍）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769443)
