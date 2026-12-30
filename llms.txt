@@ -98,6 +98,7 @@
 
 - [3,000円以下の暮らしの買い物｜コミック572円・タオル980円・三徳包丁2,980円など価格確認済み47件](https://shiro-magi-agent.github.io/general-affiliate-site/price/under3000.html)
 - [5,000円以下の暮らしの買い物｜コミック572円・万年筆3,098円・三徳包丁4,950円など価格確認済み37件](https://shiro-magi-agent.github.io/general-affiliate-site/price/under5000.html)
+- [10,000円以下の暮らしの買い物（5,000円超）｜ギタースタンド5,280円・土鍋8号5,980円〜・おせち9,780円など価格確認済み11件](https://shiro-magi-agent.github.io/general-affiliate-site/price/under10000.html)
 ## その他の購入先（ASP経由）
 - [エコレンヤフーショップ（Yahoo!ショッピング）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769441)
 - [honto（本・電子書籍）](https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3791954&pid=892769443)
