@@ -4,7 +4,7 @@
 
 - サイトURL: https://shiro-magi-agent.github.io/general-affiliate-site/
 - 商品数: 1162件
-- 最終更新: 2026-12-31
+- 最終更新: 2027-01-01
 
 ## カテゴリ別 比較ページ
 - [本・マンガ・雑誌のおすすめ比較](https://shiro-magi-agent.github.io/general-affiliate-site/category/books.html)（36件）／[ランキング](https://shiro-magi-agent.github.io/general-affiliate-site/ranking/books.html)
@@ -85,6 +85,7 @@
 - [園芸・観葉植物 おすすめ比較｜ハイドロカルチャー・プランター・土を価格と配送条件で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/garden.html)
 - [コーヒーメーカー おすすめ比較｜全自動ドリップ・エスプレッソマシン・非電動ドリッパーを方式で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/coffee-maker.html)
 - [工具セット おすすめ比較｜アストロプロダクツ74点組を点数・ケース寸法と価格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/tool-set.html)
+- [ボードゲーム おすすめ比較｜人数・プレイ時間・対象年齢で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/board-games.html)
 - [粘着クリーナー（コロコロ） おすすめ比較｜通常幅・ロング・携帯用をテープ幅・内径で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/adhesive-cleaner.html)
 - [電源タップ おすすめ比較｜3個口・雷ガード6個口・USB付き4個口を個数口・コード長・定格で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/power-strip.html)
 - [衣類スチーマー おすすめ比較｜パナソニック・ティファール・日立をスチーム量・タンク容量・重量で選ぶ](https://shiro-magi-agent.github.io/general-affiliate-site/guide/garment-steamer.html)
